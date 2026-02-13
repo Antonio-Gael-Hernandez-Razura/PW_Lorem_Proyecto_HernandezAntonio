@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proyecto Lorem</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="advertising">
+        <p>Advertising</p>
+    </div>
+<header>
+    <h1> Lorem generator</h1>
+</header>
+
+<div class="subheader">
+    <h4>Neque porro quisquam est...</h4>
+</div>
+
+    <div class="container">
+        <div class ="column">
+            <h3>What is lorem ipsum?</h3>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam auctor, nisl eget ultricies tincidunt, nunc nisl aliquam nisl, eget ultricies nisl nunc eget nisl.</p>
+            <h3>Where does it come from?</h3>
+            <p>Contrary to popular belief, Lorem Ipsum is not simply random text. It has roots in a piece of classical Latin literature from 45 BC, making it over 2000 years old.</p>
+            </div>
+        <div class="column">
+            <h3>Why do we use it?</h3>
+            <p>It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout. The point of using Lorem Ipsum is that it has a more-or-less normal distribution of letters.</p>
+            <h3>Where can I get some?</h3>
+            
+            <div class="label-container">
+            <label for="Paragraphs">Paragraphs:</label>
+            <input type="number" id="Paragraphs" name="Paragraphs" min="1" max="10">
+            </div>
+
+            <br><br>
+            <div class="radio-buttons">
+            <label>
+               <input type="radio" name="type" value="paragraphs" checked>
+                paragraphs
+            </label>
+             <br><br>
+             <label>
+                <input type="radio" name="type" value="words">
+                 words (approx.)
+             </label>
+            </div>
+            
+            <br><br>
+            <button id="generate">Generate</button>
+            <br><br>
+            <button id="copy">Copy to Clipboard</button>
+            <br><br>
+            <textarea name="ipsum" id="ipsum"></textarea>
+            
+        </div>
+    </div>
+    <footer>
+    <h2>The standard Lorem Ipsum passage, used since the 1500s</h2>
+    </footer>
+
+    <script src="scripts.js"></script>
+    </body>
+</html>
